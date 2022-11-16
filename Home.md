@@ -1,3 +1,3 @@
 zToken Wiki
 
-[Documentation For Vesting Contracts](./vesting)
+[Documentation For Vesting Contracts](./Vesting-Contracts)
